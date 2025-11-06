@@ -5,6 +5,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{21A89ABD-10AB-4E25-B5C2-6427F0912CD4}|lab5.2\\lab5.2.vcxproj|C:\\Users\\DELL\\source\\repos\\lab5.2\\lab5.2\\lab5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{21A89ABD-10AB-4E25-B5C2-6427F0912CD4}|lab5.2\\lab5.2.vcxproj|solutionrelative:lab5.2\\lab5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F2A9499-A654-0BB9-2EFB-459ED3F4B55E}|UnitTest5.2\\UnitTest5.2.vcxproj|C:\\Users\\DELL\\source\\repos\\lab5.2\\UnitTest5.2\\UnitTest5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9F2A9499-A654-0BB9-2EFB-459ED3F4B55E}|UnitTest5.2\\UnitTest5.2.vcxproj|solutionrelative:UnitTest5.2\\UnitTest5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +18,25 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest5.2.cpp",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\lab5.2\\UnitTest5.2\\UnitTest5.2.cpp",
+              "RelativeDocumentMoniker": "UnitTest5.2\\UnitTest5.2.cpp",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\lab5.2\\UnitTest5.2\\UnitTest5.2.cpp",
+              "RelativeToolTip": "UnitTest5.2\\UnitTest5.2.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-06T20:16:22.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +45,7 @@
               "RelativeDocumentMoniker": "lab5.2\\lab5.2.cpp",
               "ToolTip": "C:\\Users\\DELL\\source\\repos\\lab5.2\\lab5.2\\lab5.2.cpp",
               "RelativeToolTip": "lab5.2\\lab5.2.cpp",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAACEAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwD8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-11-01T19:57:45.254Z",
               "EditorCaption": ""

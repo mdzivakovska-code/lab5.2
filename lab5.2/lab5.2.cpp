@@ -44,8 +44,8 @@ int main()
 
 double S(const double x, const double eps, int& n, double s)
 {
-    n = 0;                // вираз залежить від умови завдання варіанту 
-    double a = (x - 1) / (x + 1);         // вираз залежить від умови завдання варіанту 
+    n = 0;                
+    double a = (x - 1) / (x + 1);        
     s = a;
     do {
         n++;
@@ -58,7 +58,7 @@ double S(const double x, const double eps, int& n, double s)
 
 double A(const double x, const int n, double a)
 {
-    double R = (2 * n - 1.0) / (2 * n + 1.0) * pow((x - 1) / (x + 1), 2);       // вираз залежить від умови завдання варіанту 
+    double R = (2 * n - 1.0) / (2 * n + 1.0) * pow((x - 1) / (x + 1), 2);       
     a *= R;
     return a;
 }
